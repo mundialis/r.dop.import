@@ -8,6 +8,9 @@ ______________________________________________________________________
 
 ***r.dop.import*** - Toolset for the import of digital orthophotos (DOPs). It includes import addons for the open geodata digital orthophotos for Germany and downloads digital orthophotos for a specified area of interest (AOI) and multiple federal states of Germany.
 
+**Local data import**<br>
+When data are imported via the local-data-path parameter, additionally a tileindex can be given as `*.gpkg`-file. Then the raster files will be imported based on the tile-index and the AOI overlap. Otherwise all local-data-files will tried to be imported and checked with AOI overlap (which is time consuming).<br>
+
 ## KEYWORDS
 
 [raster](https://grass.osgeo.org/grass-stable/manuals/keywords.html#raster), [import](https://grass.osgeo.org/grass-stable/manuals/keywords.html#import), [elevation](https://grass.osgeo.org/grass-stable/manuals/keywords.html#elevation)
@@ -51,8 +54,8 @@ ______________________________________________________________________
 
 ## AUTHORS
 
-Johannes Halbauer, [mundialis GmbH & Co. KG](https://www.mundialis.de/)  
-Anika Weinmann, [mundialis GmbH & Co. KG](https://www.mundialis.de/)  
-Julia Haas, [mundialis GmbH & Co. KG](https://www.mundialis.de/)  
-Lina Krisztian, [mundialis GmbH & Co. KG](https://www.mundialis.de/)  
+Johannes Halbauer, [mundialis GmbH & Co. KG](https://www.mundialis.de/)
+Anika Weinmann, [mundialis GmbH & Co. KG](https://www.mundialis.de/)
+Julia Haas, [mundialis GmbH & Co. KG](https://www.mundialis.de/)
+Lina Krisztian, [mundialis GmbH & Co. KG](https://www.mundialis.de/)
 Victoria-Leandra Brunn, [mundialis GmbH & Co. KG](https://www.mundialis.de/)
